@@ -1,0 +1,18 @@
+services:
+  reciboai:
+    build: .
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 35s
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATA_DIR: /app/AppData
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - reciboai_data:/app/AppData
+
+volumes:
+  reciboai_data:
