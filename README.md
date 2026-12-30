@@ -4,6 +4,14 @@
 
 ReciboAI registra tickets, capturas SPEI, PDF y facturas XML CFDI 4.0 desde un panel web o un bot de Telegram. El panel reúne los importes confirmados por categoría, permite comparar los datos extraídos con el original lado a lado y exporta los comprobantes confirmados a Excel, CSV o un webhook.
 
+### Panel y revisión lado a lado
+
+![Panel principal de ReciboAI con resumen en MXN, desglose por categoría y tabla de comprobantes](docs/screenshots/panel.jpg)
+
+| Revisión de PDF multipágina | Inspección de factura CFDI 4.0 |
+| --- | --- |
+| ![Vista dividida comparando PDF original de CFE y campos editables](docs/screenshots/revision-pdf.jpg) | ![Detalle fiscal de XML CFDI 4.0 con UUID, RFC emisor y total](docs/screenshots/revision-cfdi.jpg) |
+
 ```mermaid
 flowchart LR
     W[Panel web y API FastAPI] --> A[Casos de uso de comprobantes]
